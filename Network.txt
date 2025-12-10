@@ -1,0 +1,100 @@
+C:\Windows\System32>ipconfig /all > Network.txt
+
+C:\Windows\System32>ping 8.8.8.8 >> Network.txt
+
+C:\Windows\System32>ping google.com >> Network.txt
+
+C:\Windows\System32>netstat -an >> Network.txt
+
+C:\Windows\System32>start Network.txt
+
+pause
+
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : DESKTOP-8QLU3NR
+   Primary Dns Suffix  . . . . . . . : 
+   Node Type . . . . . . . . . . . . : Hybrid
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Ethernet adapter Ethernet:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Realtek PCIe GbE Family Controller
+   Physical Address. . . . . . . . . : 08-8F-C3-63-C8-D3
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Ethernet adapter Ethernet 3:
+
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : VirtualBox Host-Only Ethernet Adapter
+   Physical Address. . . . . . . . . : 0A-00-27-00-00-0F
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::5798:2023:6b1a:8e4f%15(Preferred) 
+   IPv4 Address. . . . . . . . . . . : 192.168.56.1(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : 
+   DHCPv6 IAID . . . . . . . . . . . : 772407335
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-2F-5C-10-CA-08-8F-C3-63-C8-D3
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Wireless LAN adapter Local Area Connection* 9:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter
+   Physical Address. . . . . . . . . : 9E-2F-9D-61-D5-91
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 10:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter #2
+   Physical Address. . . . . . . . . : 9E-2F-9D-61-C5-81
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : MediaTek Wi-Fi 6E MT7922 160MHz Wireless LAN Card
+   Physical Address. . . . . . . . . : 9C-2F-9D-61-F5-B1
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::1705:2fbf:15cd:1c17%13(Preferred) 
+   IPv4 Address. . . . . . . . . . . : 10.165.27.111(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : Wednesday, 10 December 2025 14:31:26
+   Lease Expires . . . . . . . . . . : Wednesday, 10 December 2025 15:31:33
+   Default Gateway . . . . . . . . . : 10.165.27.153
+   DHCP Server . . . . . . . . . . . : 10.165.27.153
+   DHCPv6 IAID . . . . . . . . . . . : 446443421
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-2F-5C-10-CA-08-8F-C3-63-C8-D3
+   DNS Servers . . . . . . . . . . . : 10.165.27.153
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Ethernet adapter Bluetooth Network Connection:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Bluetooth Device (Personal Area Network)
+   Physical Address. . . . . . . . . : 9C-2F-9D-61-F5-B2
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Request timed out.
+Request timed out.
+Reply from 8.8.8.8: bytes=32 time=86ms TTL=247
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 3, Received = 1, Lost = 2 (66% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 86ms, Maximum = 86ms, Average = 86ms
